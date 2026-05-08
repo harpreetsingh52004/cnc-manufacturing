@@ -59,26 +59,6 @@ A typical workflow: receive a Seneca-format drawing (`Bored Shaft — DWG L-10` 
 
 ## Repo contents
 
-```
-.
-├── README.md
-├── mastercam/
-│   ├── fINALpROJECT.emcam
-│   ├── Lab1ProjZeeshan.emcam
-│   ├── TOOLPATH TUTORIAL.emcam
-│   └── ...                    # Other .emcam files
-├── drawings/
-│   └── bored-shaft-L-10.pdf
-├── docs/
-│   ├── Mill_Harpreet Singh.pdf
-│   └── Haas Certification_Hands-on test.pdf
-├── theory/
-│   ├── speeds-feeds-notes.md
-│   └── climb-vs-conventional.md
-└── assets/
-    └── machined-aluminum-part.jpeg
-```
-
 ---
 
 📫 **Harpreet Singh** — [harpreetsingh.cloud](https://harpreetsingh.cloud) · [GitHub](https://github.com/harpreetsingh52004)
